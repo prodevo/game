@@ -1,0 +1,10 @@
+function checkSequence(expected, actual) {
+  if (!Array.isArray(expected) || !Array.isArray(actual) ||
+      expected.length === 0 || expected.length !== actual.length) {
+    return false;
+  }
+  for (let i = 0; i < expected.length; i += 1) {
+    if (expected[i] !== actual[i]) return false;
+  }
+  return true;
+}
